@@ -285,7 +285,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-furniture-landing",
-  name: { ar: "مجموعة الأثاث", en: "Furniture" },
+  name: { ar: "مجموعة الأثاث", en: "Furniture Collection" },
   description: {
     ar: "صفحتا هبوط لمتاجر الأثاث. مساحة تعرض الغرفة بنقاط تفاعلية وحاسبة المقاسات والأقمشة ومسار التوصيل والطقم، وزاوية تختصر الطريق إلى القطعة والتقسيط.",
     en: "Two landing pages for furniture stores. Masaha shows the room with hotspots, a fit calculator, fabrics, delivery steps and a set builder. Zawiya goes straight to the piece and installments.",
