@@ -610,6 +610,245 @@
       "image": ""
     },
     {
+      "title": "بطاقة الصالة",
+      "icon": "sicon-box",
+      "name": "room-slip",
+      "props": {
+        "min-height": "0"
+      },
+      "fields": [
+        {
+          "id": "show",
+          "type": "boolean",
+          "format": "switch",
+          "label": "إظهار بطاقة العرض",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "تظهر في وسط الصفحة، واللسان يبقى لإعادة فتحها.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "delay",
+          "type": "string",
+          "format": "text",
+          "label": "بعد كم ثانية",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": "رقم. صفر يعني فور فتح الصفحة.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "5"
+        },
+        {
+          "id": "once",
+          "type": "boolean",
+          "format": "switch",
+          "label": "مرة واحدة في الزيارة",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "إذا أغلقها الزائر لا تعود تلقائياً في هذه الزيارة.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "tab",
+          "type": "string",
+          "format": "text",
+          "label": "نص اللسان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 16,
+          "value": {
+            "ar": "عرض",
+            "en": "Offer"
+          }
+        },
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "عرض الصالة",
+            "en": "Showroom offer"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "خصم على طقم الجلوس",
+            "en": "A discount on the seating set"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "اطلب الكنبة هذا الأسبوع والتركيب داخل المدينة مجاناً.",
+            "en": "Order the sofa this week and assembly inside the city is free."
+          }
+        },
+        {
+          "id": "size",
+          "type": "string",
+          "format": "text",
+          "label": "مقاس القطعة",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 60,
+          "value": {
+            "ar": "٣ مقاعد — عرض ٢٢٠ سم",
+            "en": "3 seats — 220 cm wide"
+          }
+        },
+        {
+          "id": "image",
+          "type": "string",
+          "format": "image",
+          "label": "صورة القطعة",
+          "icon": "sicon-image",
+          "required": false,
+          "description": "المقاس المقترح 900×600 بكسل، إطار أفقي.",
+          "value": "https://images.pexels.com/photos/3105219/pexels-photo-3105219.jpeg?auto=compress&cs=tinysrgb&w=900"
+        },
+        {
+          "id": "price",
+          "type": "string",
+          "format": "text",
+          "label": "السعر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 30,
+          "value": {
+            "ar": "٤٨٩٠ ر.س",
+            "en": "SAR 4,890"
+          }
+        },
+        {
+          "id": "old_price",
+          "type": "string",
+          "format": "text",
+          "label": "السعر قبل الخصم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 30,
+          "value": {
+            "ar": "٥٦٠٠ ر.س",
+            "en": "SAR 5,600"
+          }
+        },
+        {
+          "id": "button",
+          "type": "string",
+          "format": "text",
+          "label": "نص الزر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اطلب القطعة",
+            "en": "Order the piece"
+          }
+        },
+        {
+          "id": "url",
+          "type": "string",
+          "format": "text",
+          "label": "رابط الزر",
+          "icon": "sicon-link",
+          "multilanguage": false,
+          "required": false,
+          "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+          "minLength": 0,
+          "maxLength": 500,
+          "value": "#product"
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "0aed9db7-cd6d-4d79-9977-ee4674f80448",
+      "image": ""
+    },
+    {
       "title": "واجهة الغرفة",
       "icon": "sicon-image",
       "name": "room-hero",
@@ -957,6 +1196,222 @@
         }
       ],
       "key": "dd2b4472-fd08-44ea-adc8-0832ffebd144",
+      "image": ""
+    },
+    {
+      "title": "لقطات الصالة",
+      "icon": "sicon-play",
+      "name": "board-cuts",
+      "props": {
+        "min-height": "640px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "من الصالة",
+            "en": "From the showroom"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان القسم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "شاهد القطعة في الغرفة",
+            "en": "See the piece in a room"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "اختر لقطة من القائمة لتشاهد الكنبة في جلسة حقيقية.",
+            "en": "Pick a clip from the list to see the sofa in a real room."
+          }
+        },
+        {
+          "id": "clips",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 6,
+          "item_label": "لقطة",
+          "fields": [
+            {
+              "id": "clips.title",
+              "type": "string",
+              "format": "text",
+              "label": "العنوان",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 60,
+              "value": {
+                "ar": "جلسة المساء",
+                "en": "Evening seating"
+              }
+            },
+            {
+              "id": "clips.caption",
+              "type": "string",
+              "format": "text",
+              "label": "سطر صغير",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 80,
+              "value": {
+                "ar": "٣ مقاعد",
+                "en": "3 seats"
+              }
+            },
+            {
+              "id": "clips.poster",
+              "type": "string",
+              "format": "image",
+              "label": "صورة الغلاف",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس المقترح 900×1100 بكسل، إطار قائم.",
+              "value": ""
+            },
+            {
+              "id": "clips.video",
+              "type": "string",
+              "format": "text",
+              "label": "رابط الفيديو",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": false,
+              "required": false,
+              "description": "ملف mp4 مباشر.",
+              "minLength": 0,
+              "maxLength": 180,
+              "value": ""
+            }
+          ],
+          "value": [
+            {
+              "clips.title": {
+                "ar": "الصالة والإطلالة",
+                "en": "The room and the view"
+              },
+              "clips.caption": {
+                "ar": "جلسة كاملة",
+                "en": "A full seating"
+              },
+              "clips.poster": "https://images.pexels.com/photos/20653874/pexels-photo-20653874.jpeg?auto=compress&cs=tinysrgb&w=900",
+              "clips.video": "https://videos.pexels.com/video-files/19064709/19064709-sd_360_640_30fps.mp4"
+            },
+            {
+              "clips.title": {
+                "ar": "قماش الكنبة",
+                "en": "The sofa cloth"
+              },
+              "clips.caption": {
+                "ar": "عن قرب",
+                "en": "Up close"
+              },
+              "clips.poster": "https://images.pexels.com/photos/3105219/pexels-photo-3105219.jpeg?auto=compress&cs=tinysrgb&w=900",
+              "clips.video": "https://videos.pexels.com/video-files/7709542/7709542-sd_960_506_25fps.mp4"
+            },
+            {
+              "clips.title": {
+                "ar": "جلسة النهار",
+                "en": "Daylight seating"
+              },
+              "clips.caption": {
+                "ar": "إضاءة طبيعية",
+                "en": "Natural light"
+              },
+              "clips.poster": "https://images.pexels.com/photos/8135275/pexels-photo-8135275.jpeg?auto=compress&cs=tinysrgb&w=1200",
+              "clips.video": "https://videos.pexels.com/video-files/7239166/7239166-sd_640_360_25fps.mp4"
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "23712328-ba6c-455f-a641-27aa0aaeaf1d",
       "image": ""
     },
     {

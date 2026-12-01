@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, image, url, num, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, sw, image, url, num, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(13086783, 1920),
@@ -258,6 +258,49 @@ const components = [
     }),
   },
   {
+    title: "بطاقة الصالة",
+    icon: "sicon-box",
+    name: "room-slip",
+    props: { "min-height": "0" },
+    fields: [
+      sw("show", "إظهار بطاقة العرض", true, "تظهر في وسط الصفحة، واللسان يبقى لإعادة فتحها."),
+      plain("delay", "بعد كم ثانية", "5", "رقم. صفر يعني فور فتح الصفحة."),
+      sw("once", "مرة واحدة في الزيارة", true, "إذا أغلقها الزائر لا تعود تلقائياً في هذه الزيارة."),
+      text("tab", "نص اللسان", L("عرض", "Offer"), { max: 16 }),
+      text("kicker", "السطر العلوي", L("عرض الصالة", "Showroom offer")),
+      text("title", "العنوان", L("خصم على طقم الجلوس", "A discount on the seating set")),
+      area("text", "النص", L("اطلب الكنبة هذا الأسبوع والتركيب داخل المدينة مجاناً.", "Order the sofa this week and assembly inside the city is free.")),
+      text("size", "مقاس القطعة", L("٣ مقاعد — عرض ٢٢٠ سم", "3 seats — 220 cm wide"), { max: 60 }),
+      image("image", "صورة القطعة", "المقاس المقترح 900×600 بكسل، إطار أفقي.", IMG.sofa),
+      text("price", "السعر", L("٤٨٩٠ ر.س", "SAR 4,890"), { max: 30 }),
+      text("old_price", "السعر قبل الخصم", L("٥٦٠٠ ر.س", "SAR 5,600"), { max: 30 }),
+      text("button", "نص الزر", L("اطلب القطعة", "Order the piece")),
+      url("url", "رابط الزر", "#product", buyHint),
+    ],
+  },
+  {
+    title: "لقطات الصالة",
+    icon: "sicon-play",
+    name: "board-cuts",
+    props: { "min-height": "640px" },
+    fields: [
+      text("kicker", "السطر العلوي", L("من الصالة", "From the showroom")),
+      text("title", "عنوان القسم", L("شاهد القطعة في الغرفة", "See the piece in a room")),
+      area("text", "النص", L("اختر لقطة من القائمة لتشاهد الكنبة في جلسة حقيقية.", "Pick a clip from the list to see the sofa in a real room.")),
+      collection("clips", "لقطة", [
+        text("title", "العنوان", L("جلسة المساء", "Evening seating"), { max: 60 }),
+        text("caption", "سطر صغير", L("٣ مقاعد", "3 seats"), { max: 80 }),
+        image("poster", "صورة الغلاف", "المقاس المقترح 900×1100 بكسل، إطار قائم."),
+        plain("video", "رابط الفيديو", "", "ملف mp4 مباشر."),
+      ], [
+        { title: L("الصالة والإطلالة", "The room and the view"), caption: L("جلسة كاملة", "A full seating"), poster: IMG.room1, video: "https://videos.pexels.com/video-files/19064709/19064709-sd_360_640_30fps.mp4" },
+        { title: L("قماش الكنبة", "The sofa cloth"), caption: L("عن قرب", "Up close"), poster: IMG.sofa, video: "https://videos.pexels.com/video-files/7709542/7709542-sd_960_506_25fps.mp4" },
+        { title: L("جلسة النهار", "Daylight seating"), caption: L("إضاءة طبيعية", "Natural light"), poster: IMG.beige, video: "https://videos.pexels.com/video-files/7239166/7239166-sd_640_360_25fps.mp4" },
+      ], 1, 6),
+      color("bg_color", "لون الخلفية"),
+    ],
+  },
+  {
     title: "فوتر المساحة",
     icon: "sicon-store",
     name: "space-footer",
@@ -279,8 +322,8 @@ const components = [
 
 const tail = ["space-metrics", "material-marks", "studio-partners", "showroom-visit", "space-footer"];
 const templates = [
-  { name: "masaha", is_default: true, primary_color: "#151515", order: ["space-bar", "room-hero", "fit-check", "swatch-board", "piece-order", "delivery-track", "set-builder", "home-stories", "space-faq", ...tail] },
-  { name: "zawiya", is_default: false, primary_color: "#b4562f", order: ["space-bar", "piece-order", "swatch-board", "fit-check", "set-builder", "space-faq", ...tail] },
+  { name: "masaha", is_default: true, primary_color: "#151515", order: ["space-bar", "room-slip", "room-hero", "board-cuts", "fit-check", "swatch-board", "piece-order", "delivery-track", "set-builder", "home-stories", "space-faq", ...tail] },
+  { name: "zawiya", is_default: false, primary_color: "#b4562f", order: ["space-bar", "room-slip", "piece-order", "board-cuts", "swatch-board", "fit-check", "set-builder", "space-faq", ...tail] },
 ];
 
 writeBundle({
