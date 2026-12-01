@@ -4908,7 +4908,8 @@
             "category_id": "",
             "primary_color": "#151515",
             "thumbnail": "",
-            "is_default": true
+            "is_default": true,
+            "public_preview_url": "https://salla.design/preview/s/ssths1ose4vi/masaha"
         },
         {
             "id": "a658d8ad-401f-4c09-81fc-a86e36fe67ed",
@@ -4916,7 +4917,8 @@
             "category_id": "",
             "primary_color": "#b4562f",
             "thumbnail": "",
-            "is_default": false
+            "is_default": false,
+            "public_preview_url": "https://salla.design/preview/s/ssths1ose4vi/zawiya"
         }
     ]
 }
