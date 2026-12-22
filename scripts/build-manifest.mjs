@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, sw, image, url, num, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, sw, image, url, num, collection, buyHint, statsFields, brandsFields, partnersFields, contactFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(13086783, 1920),
@@ -21,24 +21,6 @@ const IMG = {
 };
 
 const components = [
-  {
-    title: "رأس المساحة",
-    icon: "sicon-store",
-    name: "space-bar",
-    props: { "min-height": "72px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 144×108 بكسل (أفقية 4:3) بإطار رفيع. صورة قطعة أو شعار. تظهر بحجم ٣٦×٢٧ بكسل.",
-      bars: [
-        ["توصيل وتركيب مجاني داخل الرياض وجدة والدمام", "Free delivery and assembly in Riyadh, Jeddah and Dammam", "icon", "sicon-shipping-fast", "", "still"],
-        ["قسّطها على ٤ دفعات بدون فوائد", "Split it into 4 interest-free payments", "icon", "sicon-calculator", "", "right"],
-        ["مجموعة الشتاء: أقمشة مخملية جديدة", "Winter edit: new velvet fabrics", "image", "", IMG.thumb, "right"],
-      ],
-      barsLayout: "stack",
-      brand: ["مَساحة", "Masaha"], mark: ["أثاث للبيت", "Home furniture"],
-      links: [[["القطعة", "The piece"], "#product"], [["المقاسات", "Sizes"], "#fit"], [["الأقمشة", "Fabrics"], "#fabrics"], [["الطقم", "The set"], "#set"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط ريدكس برو للصفحة.",
-    }),
-  },
   {
     title: "واجهة الغرفة",
     icon: "sicon-image",
@@ -300,37 +282,19 @@ const components = [
       color("bg_color", "لون الخلفية"),
     ],
   },
-  {
-    title: "فوتر المساحة",
-    icon: "sicon-store",
-    name: "space-footer",
-    props: { "min-height": "300px" },
-    fields: footerFields({
-      announce: ["توصيل وتركيب مجاني — ضمان ٥ سنوات على الهيكل", "Free delivery and assembly — 5-year frame warranty"],
-      brand: ["مَساحة", "Masaha"], mark: ["أثاث للبيت", "Home furniture"],
-      about: ["ورشة أثاث سعودية في الرياض منذ ٢٠١٤، نصمم ونصنع ونركّب.", "A Saudi furniture workshop in Riyadh since 2014. We design, build and assemble."],
-      payBg: "#ffffff", payInk: "#151515", payAccent: "#b4562f",
-      col1Title: ["الأثاث", "Furniture"],
-      col1: [[["الكنب", "Sofas"], "#product"], [["الطاولات", "Tables"], "#set"], [["الكراسي", "Chairs"], "#set"], [["الأقمشة", "Fabrics"], "#fabrics"]],
-      col2: [[["الأسئلة", "Questions"], "#faq"], [["المقاسات", "Sizes"], "#fit"], [["التوصيل والتركيب", "Delivery"], "#delivery"], [["صالة العرض", "Showroom"], "#contact"]],
-      copyright: ["© ٢٠٢٦ مَساحة. جميع الحقوق محفوظة.", "© 2026 Masaha. All rights reserved."],
-      waMessage: ["مرحباً، عندي سؤال عن قطعة أثاث", "Hello, I have a question about a piece"],
-      waBg: "#f3f1ec", waInk: "#151515", topBg: "#151515", topInk: "#f3f1ec",
-    }),
-  },
 ];
 
-const tail = ["space-metrics", "material-marks", "studio-partners", "showroom-visit", "space-footer"];
+const tail = ["space-metrics", "material-marks", "studio-partners", "showroom-visit"];
 const templates = [
-  { name: "masaha", is_default: true, primary_color: "#151515", order: ["space-bar", "room-slip", "room-hero", "board-cuts", "fit-check", "swatch-board", "piece-order", "delivery-track", "set-builder", "home-stories", "space-faq", ...tail] },
-  { name: "zawiya", is_default: false, primary_color: "#b4562f", order: ["space-bar", "room-slip", "piece-order", "board-cuts", "swatch-board", "fit-check", "set-builder", "space-faq", ...tail] },
+  { name: "masaha", is_default: true, primary_color: "#151515", order: ["room-slip", "room-hero", "board-cuts", "fit-check", "swatch-board", "piece-order", "delivery-track", "set-builder", "home-stories", "space-faq", ...tail] },
+  { name: "zawiya", is_default: false, primary_color: "#b4562f", dark: true, order: ["room-hero", "piece-order", "fit-check", "swatch-board", "board-cuts", "set-builder", "delivery-track", "space-faq", ...tail] },
 ];
 
 writeBundle({
   slug: "tw-furniture-landing",
   name: { ar: "مجموعة الأثاث", en: "Furniture Collection" },
   description: {
-    ar: "صفحتا هبوط لمتاجر الأثاث. مساحة تعرض الغرفة بنقاط تفاعلية وحاسبة المقاسات والأقمشة ومسار التوصيل والطقم، وزاوية تختصر الطريق إلى القطعة والتقسيط.",
-    en: "Two landing pages for furniture stores. Masaha shows the room with hotspots, a fit calculator, fabrics, delivery steps and a set builder. Zawiya goes straight to the piece and installments.",
+    ar: "صفحتا هبوط لمتاجر الأثاث. «مساحة» فاتحة تعرض الغرفة بنقاط تفاعلية ومسار التوصيل، و«زاوية» داكنة تركز على القطعة والمقاسات والأقمشة والطقم.",
+    en: "Two landing pages for furniture stores. A light one that shows the room with hotspots and delivery steps, and a dark one focused on the piece, sizes, fabrics and the set.",
   },
 }, components, templates);
