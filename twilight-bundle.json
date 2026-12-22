@@ -4,8 +4,8 @@
         "en": "Furniture Collection"
     },
     "description": {
-        "ar": "صفحتا هبوط لمتاجر الأثاث. «مساحة» فاتحة تعرض الغرفة بنقاط تفاعلية ومسار التوصيل، و«زاوية» داكنة تركز على القطعة والمقاسات والأقمشة والطقم.",
-        "en": "Two landing pages for furniture stores. A light one that shows the room with hotspots and delivery steps, and a dark one focused on the piece, sizes, fabrics and the set."
+        "ar": "صفحتا هبوط لمتاجر الأثاث. مساحة تعرض الغرفة بنقاط تفاعلية وحاسبة المقاسات والأقمشة ومسار التوصيل والطقم، وزاوية تختصر الطريق إلى القطعة والتقسيط.",
+        "en": "Two landing pages for furniture stores. Masaha shows the room with hotspots, a fit calculator, fabrics, delivery steps and a set builder. Zawiya goes straight to the piece and installments."
     },
     "author": {
         "name": "Saji",
@@ -13,7 +13,7 @@
         "url": "https://saji-tech.com/"
     },
     "author_email": "sajispprt@gmail.com",
-    "support_url": "https://github.com/Ashaheen892/tw-furniture-landing",
+    "support_url": "https://saji-tech.com/",
     "repository": "https://github.com/Ashaheen892/tw-furniture-landing",
     "features": [
         "landing-page-templates"
